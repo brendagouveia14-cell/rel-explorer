@@ -1,0 +1,176 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at center, #123b35 0%, #071713 55%, #020807 100%);
+  color: #d9fff3;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(81, 255, 208, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(81, 255, 208, .035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+#inicio {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  position: relative;
+}
+
+.status {
+  color: #5df5c1;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 30px;
+}
+
+#inicio h1 {
+  font-size: clamp(48px, 9vw, 100px);
+  letter-spacing: 12px;
+  color: #d5fff1;
+  text-shadow: 0 0 25px #28dba9;
+}
+
+#inicio h2 {
+  color: #62dcb9;
+  letter-spacing: 5px;
+  font-size: 14px;
+  margin: 18px 0 25px;
+}
+
+#inicio p:not(.status) {
+  max-width: 570px;
+  color: #a9cfc2;
+  line-height: 1.8;
+}
+
+button {
+  margin-top: 35px;
+  padding: 17px 30px;
+  border: 1px solid #53e9bd;
+  background: rgba(26, 115, 91, .18);
+  color: #caffef;
+  letter-spacing: 3px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+button:hover {
+  background: #1c8b6d;
+  box-shadow: 0 0 25px #35dca9;
+  transform: translateY(-3px);
+}
+
+#laboratorio {
+  min-height: 100vh;
+  padding: 30px;
+  position: relative;
+}
+
+#laboratorio[hidden] {
+  display: none;
+}
+
+header {
+  border-bottom: 1px solid #286b59;
+  padding-bottom: 20px;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  letter-spacing: 5px;
+  color: #75f5cb;
+}
+
+header p {
+  color: #6d9e8d;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-top: 8px;
+}
+
+.painel {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(260px, .8fr);
+  gap: 20px;
+}
+
+#viewer {
+  min-height: 500px;
+  border: 1px solid #286b59;
+  background: radial-gradient(circle, #123b35, #04100d 75%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #69cdb0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#viewer canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+aside {
+  padding: 25px;
+  border: 1px solid #286b59;
+  background: rgba(6, 24, 19, .8);
+  line-height: 1.8;
+}
+
+aside h2 {
+  color: #76f5cb;
+  font-size: 19px;
+  margin-bottom: 20px;
+}
+
+aside h3 {
+  color: #5bdcb4;
+  margin: 25px 0 10px;
+}
+
+aside p, aside li {
+  color: #a8cfc1;
+  font-size: 14px;
+}
+
+aside ul {
+  padding-left: 20px;
+}
+
+@media (max-width: 800px) {
+  .painel {
+    grid-template-columns: 1fr;
+  }
+
+  #viewer {
+    min-height: 380px;
+  }
+
+  #laboratorio {
+    padding: 18px;
+  }
+}
