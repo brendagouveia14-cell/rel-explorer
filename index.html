@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REL Explorer | Laboratório Celular</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main id="inicio">
+    <p class="status">SISTEMA DE PESQUISA CELULAR // ONLINE</p>
+    <h1>REL EXPLORER</h1>
+    <h2>LABORATÓRIO DE BIOLOGIA CELULAR</h2>
+    <p>
+      Uma experiência interativa para explorar a estrutura
+      e as funções do retículo endoplasmático liso.
+    </p>
+    <button onclick="iniciar()">INICIAR EXPLORAÇÃO</button>
+  </main>
+
+  <section id="laboratorio" hidden>
+    <header>
+      <h1>REL EXPLORER</h1>
+      <p>AMBIENTE DE EXPLORAÇÃO CELULAR</p>
+    </header>
+
+    <div class="painel">
+      <div id="viewer">
+        <p>MODELO 3D DO RETÍCULO ENDOPLASMÁTICO LISO</p>
+      </div>
+
+      <aside>
+        <h2>RETÍCULO ENDOPLASMÁTICO LISO</h2>
+        <p>
+          Organela formada por uma rede de membranas
+          interconectadas, principalmente tubulares,
+          sem ribossomos aderidos à superfície.
+        </p>
+        <h3>CARACTERÍSTICAS</h3>
+        <ul>
+          <li>Rede de túbulos membranosos.</li>
+          <li>Ausência de ribossomos.</li>
+          <li>Presente em células eucarióticas.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <button onclick="voltar()">VOLTAR AO INÍCIO</button>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
